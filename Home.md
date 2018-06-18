@@ -1,0 +1,1 @@
+Icon for this app: https://unicode-table.com/en/1F917/
